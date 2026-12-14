@@ -10,7 +10,7 @@
 
     <properties>
         <maven.compiler.source>21</maven.compiler.source>
-        <maven.compiler.target>21</maven.compiler.target>
+        <maven.compiler.target>21clea</maven.compiler.target>
     </properties>
 
 </project>
